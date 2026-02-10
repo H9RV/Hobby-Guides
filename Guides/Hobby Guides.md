@@ -1,0 +1,11 @@
+---
+
+---
+
+---
+# Bass
+- [[Techniques]]
+- [[Practice]]
+
+---
+
